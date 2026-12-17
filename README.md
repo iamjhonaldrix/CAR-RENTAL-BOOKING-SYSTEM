@@ -2,8 +2,10 @@
 
 A local-first fleet and car rental management application built with Python and **Flet** (Material 3) using **SQLite** for offline data persistence.
 
-- **Repository:** [iamjhonaldrix/CAR-RENTAL-BOOKING-SYSTEM](https://github.com/iamjhonaldrix/CAR-RENTAL-BOOKING-SYSTEM)
-- **Android APK Download:** [GitHub Releases](https://github.com/iamjhonaldrix/CAR-RENTAL-BOOKING-SYSTEM/releases)
+[![Click Me to Download Android APK](https://img.shields.io/badge/📱_Click_Me_to_Download-Android_APK_(v1.0.0)-2ea44f?style=for-the-badge&logo=android&logoColor=white)](https://github.com/iamjhonaldrix/CAR-RENTAL-BOOKING-SYSTEM/releases/latest/download/app-release.apk)
+[![View All Releases](https://img.shields.io/badge/📦_All_Releases-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/iamjhonaldrix/CAR-RENTAL-BOOKING-SYSTEM/releases)
+
+> **Direct Download:** 👉 [**Click Me to Download `app-release.apk`**](https://github.com/iamjhonaldrix/CAR-RENTAL-BOOKING-SYSTEM/releases/latest/download/app-release.apk)
 
 ---
 
@@ -19,7 +21,7 @@ A local-first fleet and car rental management application built with Python and 
 ## Android Installation & APK Build
 
 ### Option 1: Install Pre-Built APK (Recommended)
-1. Open the [GitHub Releases page](https://github.com/iamjhonaldrix/CAR-RENTAL-BOOKING-SYSTEM/releases) on your Android phone and download `app-release.apk`.
+1. Tap [**Click Me to Download `app-release.apk`**](https://github.com/iamjhonaldrix/CAR-RENTAL-BOOKING-SYSTEM/releases/latest/download/app-release.apk) on your Android phone (or visit the [Releases page](https://github.com/iamjhonaldrix/CAR-RENTAL-BOOKING-SYSTEM/releases)).
 2. Open `app-release.apk` from your phone's **Files** or **Downloads** app.
 3. If prompted, tap **Settings**, enable **Allow from this source** for your browser or file manager, go back, and tap **Install**.
 4. Launch **AP Car Rentals** from your home screen or app drawer.
