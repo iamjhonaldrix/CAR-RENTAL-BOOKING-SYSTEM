@@ -1,11 +1,11 @@
 # AP Car Rentals
 
-A local-first fleet and car rental management application built with Python and **Flet** (Material 3) using **SQLite** for offline data persistence.
+A local-first fleet and car rental management application built with Python and **Flet** (Material 3) using **SQLite** for offline data persistence. Designed for desktop (Windows, macOS, Linux) and Android.
 
-[![Click Me to Download Android APK](https://img.shields.io/badge/📱_Click_Me_to_Download-Android_APK_(v1.0.0)-2ea44f?style=for-the-badge&logo=android&logoColor=white)](https://github.com/iamjhonaldrix/CAR-RENTAL-BOOKING-SYSTEM/releases/latest/download/app-release.apk)
-[![View All Releases](https://img.shields.io/badge/📦_All_Releases-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/iamjhonaldrix/CAR-RENTAL-BOOKING-SYSTEM/releases)
+[![Click Me to Download Android APK](https://img.shields.io/badge/Click_Me_to_Download-Car.Rental.apk_(v1.0.0)-2EA44F?style=for-the-badge&logo=android&logoColor=white)](https://github.com/iamjhonaldrix/CAR-RENTAL-BOOKING-SYSTEM/releases/download/v1.0.0/Car.Rental.apk)
 
-> **Direct Download:** 👉 [**Click Me to Download `app-release.apk`**](https://github.com/iamjhonaldrix/CAR-RENTAL-BOOKING-SYSTEM/releases/latest/download/app-release.apk)
+- **Direct APK Download:** [Click here to download `Car.Rental.apk` (v1.0.0)](https://github.com/iamjhonaldrix/CAR-RENTAL-BOOKING-SYSTEM/releases/download/v1.0.0/Car.Rental.apk)
+- **All Releases:** [View GitHub Releases](https://github.com/iamjhonaldrix/CAR-RENTAL-BOOKING-SYSTEM/releases)
 
 ---
 
@@ -18,30 +18,36 @@ A local-first fleet and car rental management application built with Python and 
 
 ---
 
-## Android Installation & APK Build
+## Android Installation
 
 ### Option 1: Install Pre-Built APK (Recommended)
-1. Tap [**Click Me to Download `Car.Rental.apk`**](https://github.com/iamjhonaldrix/CAR-RENTAL-BOOKING-SYSTEM/releases/download/v1.0.0/Car.Rental.apk) on your Android phone (or visit the [Releases page](https://github.com/iamjhonaldrix/CAR-RENTAL-BOOKING-SYSTEM/releases)).
-2. Open `app-release.apk` from your phone's **Files** or **Downloads** app.
-3. If prompted, tap **Settings**, enable **Allow from this source** for your browser or file manager, go back, and tap **Install**.
-4. Launch **AP Car Rentals** from your home screen or app drawer.
+1. **[Click here to download `Car.Rental.apk`](https://github.com/iamjhonaldrix/CAR-RENTAL-BOOKING-SYSTEM/releases/download/v1.0.0/Car.Rental.apk)** on your Android phone or tablet.
+2. Open `Car.Rental.apk` from your **Files** or **Downloads** app.
+3. If prompted, allow installation from unknown sources for your browser or file manager, then tap **Install**.
+4. Open **AP Car Rentals** from your app drawer. A local SQLite database is created automatically on your device.
 
-### Option 2: Build the Android APK From Source
-Requires **Python 3.10+**, **Flet**, **Flutter**, **Android SDK 36**, **Android Build-Tools 28.0.3**, and Windows **Developer Mode** enabled (`start ms-settings:developers`):
+### Option 2: Build the Android APK Yourself
+Requires **Flutter**, **Android SDK 36**, **Android Build-Tools 28.0.3**, and Windows **Developer Mode** enabled (`start ms-settings:developers`):
 
 ```bash
 python -m flet.cli build apk
 ```
 
-The compiled Android installer is generated at:
+The compiled installer is generated at:
 ```text
 build/apk/app-release.apk
 ```
 
 ---
 
-## Running on Desktop (Windows / macOS / Linux)
+## Running on Desktop
 
+### Requirements
+- **Python 3.10+**
+- **Flet** (`pip install flet`)
+- Uses Python's built-in `sqlite3`, `csv`, `io`, `math`, and `datetime` modules (no external database server required).
+
+### Setup & Launch
 1. **Clone the repository:**
    ```bash
    git clone https://github.com/iamjhonaldrix/CAR-RENTAL-BOOKING-SYSTEM.git
@@ -63,32 +69,10 @@ build/apk/app-release.apk
 
 ## Usage Guide
 
-### 1. Cars (Fleet & Booking)
-- **Add a Vehicle:** Click **Add Car**, enter the plate number and car model, and save.
-- **Book a Rental:** Click **Rent this car** on any available vehicle, enter the customer's name, contact number, pickup date/time, duration (`1`–`720` hours), hourly rate, and initial payment, then confirm.
-- **Remove/Archive a Vehicle:** Click the delete/archive button on an unrented vehicle to hide it from active booking lists while preserving past rental and expense history.
-
-### 2. Rentals (Tracking, Payments & Overtime)
-- **Filter Rentals:** Switch between **Ongoing**, **Completed**, and **Canceled** views.
-- **Inspect Details & Overtime:** Tap any rental card to see booked hours, expected return time, hourly rate, automatic overtime calculation (charged per started hour past due), amount paid, tips, and remaining balance.
-- **Update & Complete:** Record additional payments or tips, edit customer/rental details anytime, mark the vehicle as returned, or cancel the booking.
-
-### 3. Expenses (Maintenance & Operating Costs)
-- Expand **Add Expense Entry**, select the vehicle, enter the date (`YYYY-MM-DD`), description, and cost, and click **Save Expense**.
-- View chronological expense entries and the cumulative expense total below the form.
-
-### 4. Reports & Exports
-- Select a **Year** and **Period** (whole year or a specific month) and click **Show Report** to view gross rental revenue, tips, total expenses, unpaid balances, net profit, and per-vehicle breakdowns.
-- **Export CSV (`.csv`):** Save a spreadsheet-ready report of rentals and expenses.
-- **Export PDF (`.pdf`):** Generate a formatted multi-section financial and fleet summary report.
-- **Back Up Database (`.db`):** Save a full copy of your SQLite database file for safekeeping.
-
----
-
-## Data Storage
-
-- **Android:** Stored inside the app's private storage directory (`FLET_APP_STORAGE_DATA/rental.db`), keeping your device records persistent across restarts.
-- **Desktop:** Stored locally as `rental.db` in the project folder (ignored by Git via `.gitignore`).
+1. **Cars:** Click **Add Car** to register a plate number and vehicle model. Click **Rent this car** on any available vehicle to create a booking (`1–720` hours).
+2. **Rentals:** Tap any rental card to view booked duration, hourly rate, live overtime charges, and balance due. Record payments/tips, edit rental details, mark returned, or cancel.
+3. **Expenses:** Expand **Add Expense Entry**, pick a car, date (`YYYY-MM-DD`), description, and amount, then click **Save Expense**.
+4. **Reports:** Select a **Year** and **Period** (whole year or specific month) and click **Show Report**. Use **Export CSV (.csv)**, **Export PDF (.pdf)**, or **Back Up Database (.db)** to save files locally.
 
 ---
 
@@ -97,6 +81,6 @@ build/apk/app-release.apk
 ```text
 CAR-RENTAL-BOOKING-SYSTEM/
 ├── MAIN.PY        # Complete Flet UI, SQLite schema, overtime & PDF/CSV export logic
-├── README.md      # Android installation, desktop setup, and usage documentation
+├── README.md      # Direct APK download, setup, build, and usage documentation
 └── .gitignore     # Excludes local rental.db, build artifacts, and exported reports
 ```
