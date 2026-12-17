@@ -21,7 +21,7 @@ A local-first fleet and car rental management application built with Python and 
 ## Android Installation & APK Build
 
 ### Option 1: Install Pre-Built APK (Recommended)
-1. Tap [**Click Me to Download `app-release.apk`**](https://github.com/iamjhonaldrix/CAR-RENTAL-BOOKING-SYSTEM/releases/latest/download/app-release.apk) on your Android phone (or visit the [Releases page](https://github.com/iamjhonaldrix/CAR-RENTAL-BOOKING-SYSTEM/releases)).
+1. Tap [**Click Me to Download `Car.Rental.apk`**](https://github.com/iamjhonaldrix/CAR-RENTAL-BOOKING-SYSTEM/releases/download/v1.0.0/Car.Rental.apk) on your Android phone (or visit the [Releases page](https://github.com/iamjhonaldrix/CAR-RENTAL-BOOKING-SYSTEM/releases)).
 2. Open `app-release.apk` from your phone's **Files** or **Downloads** app.
 3. If prompted, tap **Settings**, enable **Allow from this source** for your browser or file manager, go back, and tap **Install**.
 4. Launch **AP Car Rentals** from your home screen or app drawer.
