@@ -96,3 +96,5 @@ build\apk\app-release.apk
   * **Export CSV (`.csv`):** Saves a UTF-8 spreadsheet containing summary metrics, vehicle performance, and monthly breakdowns (when viewing a whole year).
   * **Export PDF (`.pdf`):** Generates a styled, printable single-page summary report for the selected period.
   * **Back Up Database (`.db`):** Saves a full copy of `rental.db` for safekeeping.build/ 
+ 
+build/
