@@ -1,0 +1,45 @@
+%PDF-1.4
+1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj
+2 0 obj << /Type /Pages /Kids [3 0 R] /Count 1 >> endobj
+3 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >> endobj
+4 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> endobj
+5 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >> endobj
+6 0 obj << /Length 944 >> stream
+0.05 0.45 0.42 rg
+50 742 512 34 re f
+1 1 1 rg
+BT /F2 15 Tf 60 754 Td (AP Car Rentals - Financial & Fleet Report) Tj ET
+0 0 0 rg
+BT /F1 10 Tf 50 724 Td (Period: 2026-12   |   Generated: 2026-12-18 00:29) Tj ET
+0.78 0.80 0.82 RG
+50 714 m 562 714 l S
+BT /F1 11 Tf 50 694 Td (Total Rentals: 6) Tj ET
+BT /F1 11 Tf 50 677 Td (Income: PHP 8,000.00) Tj ET
+BT /F1 11 Tf 50 660 Td (Tips Collected: PHP 600.00) Tj ET
+BT /F1 11 Tf 50 643 Td (Expenses: PHP 1,000.00) Tj ET
+BT /F1 11 Tf 50 626 Td (Net Profit: PHP 7,000.00) Tj ET
+BT /F1 11 Tf 50 609 Td (Unpaid Balance on Period Rentals: PHP 15,000.00) Tj ET
+0.93 0.96 0.96 rg
+50 578 512 20 re f
+0.05 0.35 0.32 rg
+BT /F2 10 Tf 58 584 Td (Vehicle   |   Plate   |   Rentals   |   Billed Total) Tj ET
+0 0 0 rg
+BT /F1 10 Tf 58 566 Td (TOTOYA   |   123456   |   4   |   PHP 13,000.00) Tj ET
+0.97 0.98 0.98 rg
+50 545 512 16 re f
+0 0 0 rg
+BT /F1 10 Tf 58 550 Td (2022   |   982QIH   |   2   |   PHP 10,000.00) Tj ET
+endstream endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer << /Size 7 /Root 1 0 R >>
+startxref
+1391
+%%EOF
